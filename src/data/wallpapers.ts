@@ -423,4 +423,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Made for dark mode: the deep teal ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the coastline appears to slide behind your windows. The brightest recursion sits in the lower two-thirds with clean dark margins in the upper right, leaving room for menu bars, widgets, clock overlays and a full dock anywhere in the frame. Pair it with teal, emerald or chartreuse UI accents, a dark editor theme, or lift the chartreuse-teal-indigo triad straight into a terminal and dashboard palette — this is a wallpaper that doubles as a colour scheme reference. Especially suited to developers, data scientists and mathematicians who want a fractal with the palette of work, not neon fantasy.',
   },
+  {
+    file: '/wallpapers/dawn-fog-quiet-valley.jpg',
+    slug: 'dawn-fog-quiet-valley',
+    title: 'Dawn Fog Quiet Valley',
+    seoTitle: 'Dawn Valley Wallpaper — Misty Green Meadow Morning Desktop Background (1792×1024)',
+    tags: ['Nature', 'Valley', 'Fog', 'Dawn', 'Meadow', 'Calm'],
+    theme: 'nature',
+    width: 1792,
+    height: 1024,
+    description:
+      'A quiet green valley photographed at first light: low fog drifts between soft rolling meadows and distant forested hills, and a narrow still stream holds the pale gold of a sun just clearing the ridge. The composition stays deliberately open — most of the frame is gentle mist and meadow rather than a single dramatic focal point, so the eye rests instead of hunting. The palette keeps cool blue-green shadow against a thin band of warm dawn light along the horizon, reading as genuine early morning rather than a warm filter applied afterwards. No path, no people, no text: just the patient stillness of a valley before the day starts. The mood is calm and unhurried, in the tradition of landscape photography that settles a working screen rather than decorating it.',
+    useCase:
+      'Suits both light- and dark-mode desktops: the soft mist flatters light UI chrome, while the darker hillside and stream shadows give the frame enough depth to sit comfortably behind dark themes. The even upper sky and open meadow keep menu bars, widgets, clock overlays and a full dock legible in every corner — nothing in the image competes with your windows. On standard 16:9 and 16:10 screens the composition sits without cropping, and the horizontal banding of fog extends naturally across multi-monitor setups. Pair it with sage, slate or warm-grey desktop accents, a paper-toned editor theme, or lift the green-gold-mist triad into UI work. Ideal for writers, readers and anyone who wants their workspace to open on quiet rather than noise.',
+  },
 ]
