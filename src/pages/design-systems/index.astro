@@ -21,11 +21,11 @@ const kits = [
     accent: 'live',
   },
   {
-    slug: 'coming-soon',
-    name: 'Kit #2 — shipping in 2 weeks',
-    tagline: 'The next design system kit lands here on the biweekly cadence.',
-    tags: ['NEXT UP'],
-    coming: true,
+    slug: 'warm-editorial',
+    name: 'Warm Editorial',
+    tagline: 'Serif-led, print-inspired. Fraunces + Source Serif 4, paper tones, one ink-red accent, rules instead of shadows.',
+    tags: ['SERIF', 'EDITORIAL', 'LONG-FORM'],
+    accent: 'live',
   },
 ];
 ---
@@ -34,7 +34,7 @@ const kits = [
   <div class="page-hero">
     <div class="beta-badge">
       <span class="pulse-dot"></span>
-      <span>1 design system · new every 2 weeks</span>
+      <span>2 design systems · new every 2 weeks</span>
     </div>
     <h1>free design systems,<br>designed properly.</h1>
     <p class="hero-subtitle">Copy-paste design system kits: the spec (fonts, colour tokens, type ramp, spacing, component rules) plus a live HTML preview. MIT-free to use — no signup, no attribution needed.</p>
@@ -51,7 +51,7 @@ const kits = [
 
   <h2 class="section-label">Design systems</h2>
   <div class="kit-grid">
-    {kits.filter(kit => !kit.coming).map((kit) => (
+    {kits.filter(kit => !kit.coming).map((kit, i, arr) => (
       <a href={`/design-systems/${kit.slug}/`} class="kit-card">
         <div class="kit-swatch">
           <svg class="card-icon" viewBox="0 0 64 64" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 46V18l10-4 15 6 10-4v28l-10 4-15-6-10 4"/><path d="M22 14v28"/><path d="M37 20v28"/></svg>
@@ -59,7 +59,7 @@ const kits = [
         <div class="kit-body">
           <div class="kit-title-row">
             <h3>{kit.name}</h3>
-            <span class="kit-live"><span class="live-dot"></span>KIT 01</span>
+            <span class="kit-live"><span class="live-dot"></span>KIT {String(i + 1).padStart(2, '0')}</span>
           </div>
           <p>{kit.tagline}</p>
           <div class="kit-tags">{kit.tags.map(t => <span>{t}</span>)}</div>

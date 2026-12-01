@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReddTools Design System — Warm Editorial — Live Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FAF6EF;
+    --paper-raised: #F3EDE2;
+    --ink: #1F1B16;
+    --ink-soft: #5A5248;
+    --ink-faint: #8C8275;
+    --rule: #E0D7C8;
+    --ink-red: #B3301F;
+    --moss: #4E6B4E;
+    --amber: #C08A2D;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Source Serif 4', Georgia, serif;
+    --font-mono: 'IBM Plex Mono', 'SF Mono', monospace;
+    --radius-pill: 9999px;
+  }
+  html { -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body); font-size: 17px; line-height: 1.7;
+    color: var(--ink); background: var(--paper);
+    max-width: 720px; margin: 0 auto; padding: 40px 24px 96px;
+  }
+  ::selection { background: rgba(179, 48, 31, 0.14); }
+  a { color: var(--ink-red); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; transition: text-decoration 150ms ease; }
+  a:hover { text-decoration: none; }
+
+  .kicker {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+    text-transform: uppercase; letter-spacing: 0.1em;
+    color: var(--ink-faint); margin-bottom: 12px;
+  }
+  section { margin-top: 80px; }
+  h2 { font-family: var(--font-display); font-weight: 600; font-size: 30px; line-height: 1.2; margin: 0 0 16px; }
+  .lede { font-size: 21px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 24px; }
+  .rule { border: 0; border-top: 1px solid var(--rule); margin: 32px 0; }
+
+  /* hero specimen */
+  .hero { margin-top: 0; }
+  .hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.75rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -0.01em; margin: 8px 0 16px; }
+  .hero p { font-size: 21px; color: var(--ink-soft); margin: 0 0 24px; max-width: 55ch; }
+  .folio { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-faint); border-bottom: 1px solid var(--rule); padding-bottom: 12px; }
+  .live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--ink-red); animation: blink 3s infinite; vertical-align: 1px; }
+  @keyframes blink { 0%, 55% { opacity: 1; } 60%, 100% { opacity: 0.15; } }
+
+  /* colour chips */
+  .chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; }
+  .chip { background: var(--paper); border: 1px solid var(--rule); overflow: hidden; transition: border-color 250ms ease; }
+  .chip:hover { border-color: var(--ink-soft); }
+  .chip .swatch { height: 56px; border-bottom: 1px solid var(--rule); }
+  .chip .meta { padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+  .chip .meta b { font-family: var(--font-body); font-weight: 600; font-size: 14px; }
+  .chip .meta code { font-family: var(--font-mono); font-size: 11px; color: var(--ink-faint); }
+
+  /* type ramp */
+  .ramp div { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .ramp div:last-child { border-bottom: none; }
+  .ramp-label { float: right; font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-faint); padding-top: 16px; }
+  .t-hero { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.75rem, 6vw, 4.5rem); line-height: 1.05; }
+  .t-h2 { font-family: var(--font-display); font-weight: 600; font-size: 30px; }
+  .t-h3 { font-family: var(--font-display); font-weight: 600; font-size: 22px; }
+  .t-lede { font-size: 21px; line-height: 1.6; color: var(--ink-soft); }
+  .t-body { font-size: 17px; }
+  .t-small { font-size: 14px; color: var(--ink-soft); }
+  .t-label { font-family: var(--font-mono); font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-faint); }
+
+  /* component specimens */
+  .teaser { padding: 24px 0; border-bottom: 1px solid var(--rule); display: block; text-decoration: none; transition: 250ms ease; }
+  .teaser:hover { text-decoration: none; }
+  .teaser:hover .teaser-title { color: var(--ink-red); }
+  .teaser-title { font-family: var(--font-display); font-weight: 600; font-size: 26px; color: var(--ink); transition: color 250ms ease; text-decoration: none; }
+  .teaser-dek { color: var(--ink-soft); margin: 6px 0 0; }
+  .teaser-meta { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-faint); }
+  .teaser-meta.k { color: var(--ink-red); }
+
+  blockquote { border-left: 2px solid var(--ink-red); padding-left: 24px; font-family: var(--font-display); font-size: 20px; line-height: 1.5; margin: 24px 0; }
+
+  /* controls */
+  .controls { display: flex; gap: 32px; flex-wrap: wrap; align-items: flex-start; margin-top: 24px; }
+  .field label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+  .field input {
+    font-family: var(--font-body); font-size: 16px;
+    background: transparent; border: 0; border-bottom: 1px solid var(--rule);
+    padding: 10px 2px; outline: none; width: 240px;
+    transition: border-color 150ms ease;
+  }
+  .field input:focus { border-bottom-color: var(--ink); outline: 2px solid var(--ink-red); outline-offset: 2px; }
+  .btn {
+    display: inline-block; padding: 10px 24px; font-family: var(--font-body); font-size: 15px; font-weight: 600;
+    background: var(--ink); color: var(--paper); border: 1px solid var(--ink); cursor: pointer;
+    transition: background 250ms ease;
+  }
+  .btn:hover { background: var(--ink-red); border-color: var(--ink-red); }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn.ghost:hover { background: var(--paper-raised); }
+  .btn.pill { border-radius: var(--radius-pill); }
+
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
+  .tag { font-family: var(--font-mono); font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; border: 1px solid var(--rule); border-radius: var(--radius-pill); padding: 4px 14px; color: var(--ink-soft); }
+
+  footer { margin-top: 96px; padding-top: 24px; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: baseline; }
+  footer .brand { font-family: var(--font-display); font-weight: 600; font-size: 22px; }
+</style>
+</head>
+<body>
+
+<div class="folio">
+  <span>REDDTOOLS · DS-02</span>
+  <span><span class="live-dot"></span> WARM EDITORIAL</span>
+</div>
+
+<section class="hero">
+  <span class="kicker">Warm Editorial · Kit Preview</span>
+  <h1>words, set with care.</h1>
+  <p>A serif-led, print-inspired system for long reading: paper tones, one deep ink red, rules instead of shadows.</p>
+</section>
+
+<section id="colour">
+  <span class="kicker">01 — Colour</span>
+  <h2>Paper, ink, and one red</h2>
+  <p class="lede">The paper and ink greys do all the work. Deep ink red is the single accent — links, focus, and the current state. Moss and amber exist only for status.</p>
+  <div class="chips">
+    <div class="chip"><div class="swatch" style="background:#FAF6EF"></div><div class="meta"><b>paper</b><code>#FAF6EF</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#F3EDE2"></div><div class="meta"><b>paper-raised</b><code>#F3EDE2</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#1F1B16"></div><div class="meta"><b>ink</b><code>#1F1B16</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#5A5248"></div><div class="meta"><b>ink-soft</b><code>#5A5248</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#8C8275"></div><div class="meta"><b>ink-faint</b><code>#8C8275</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#E0D7C8"></div><div class="meta"><b>rule</b><code>#E0D7C8</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#B3301F"></div><div class="meta"><b>ink-red</b><code>#B3301F</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#4E6B4E"></div><div class="meta"><b>moss (ok)</b><code>#4E6B4E</code></div></div>
+    <div class="chip"><div class="swatch" style="background:#C08A2D"></div><div class="meta"><b>amber (warn)</b><code>#C08A2D</code></div></div>
+  </div>
+</section>
+
+<section id="type">
+  <span class="kicker">02 — Typography</span>
+  <h2>The type ramp</h2>
+  <p class="lede">Fraunces for display, Source Serif 4 for reading, IBM Plex Mono for folios and kickers. Body runs 17px over 1.7 with a 66ch measure.</p>
+  <div class="ramp">
+    <div><span class="ramp-label">display · fraunces 600 · clamp</span><span class="t-hero">Set with care</span></div>
+    <div><span class="ramp-label">h2 · fraunces 600 · 30px</span><span class="t-h2">Print metaphors, web behaviour</span></div>
+    <div><span class="ramp-label">h3 · fraunces 600 · 22px</span><span class="t-h3">Subheads carry the structure</span></div>
+    <div><span class="ramp-label">lede · 21px/1.6</span><span class="t-lede">A lede opens the section in a larger, softer voice.</span></div>
+    <div><span class="ramp-label">body · 17px/1.7</span><span class="t-body">Body text at 17px with a line-height of 1.7, capped at 66 characters. This is where the kit earns its keep: essays, documentation, and long feature pages set in Source Serif 4 with ragged-right lines and comfortable leading.</span></div>
+    <div><span class="ramp-label">small · 14px</span><span class="t-small">Small text for captions, credits, and helper copy in a soft ink.</span></div>
+    <div><span class="ramp-label">label · mono 11px 500</span><span class="t-label">IBM Plex Mono · Uppercase · Letterspaced</span></div>
+  </div>
+</section>
+
+<section id="components">
+  <span class="kicker">03 — Components</span>
+  <h2>Teasers, quotes, controls</h2>
+  <p class="lede">Square corners, 1px rules, no shadows. Cards separate by border darkness and one red accent — the hovered headline turns to ink red.</p>
+
+  <a class="teaser" href="#components">
+    <span class="teaser-meta k">Essay · Hover me</span><br>
+    <span class="teaser-title">The quiet craft of the second draft</span>
+    <p class="teaser-dek">Why editing in passes beats fixing as you go — and what print editors already knew about distance.</p>
+    <span class="teaser-meta">8 MIN READ ↗</span>
+  </a>
+  <hr class="rule">
+  <a class="teaser" href="#components" style="border-bottom:none">
+    <span class="teaser-meta k">Feature · Hover me</span><br>
+    <span class="teaser-title">Rules carry the hierarchy</span>
+    <p class="teaser-dek">A second teaser with the same anatomy: kicker, headline, dek, meta. No images required.</p>
+    <span class="teaser-meta">5 MIN READ ↗</span>
+  </a>
+
+  <hr class="rule">
+  <span class="kicker">BLOCKQUOTE</span>
+  <blockquote>The page should feel settled, like something printed — not something still loading.</blockquote>
+
+  <div class="controls">
+    <div class="field">
+      <label for="demo-input">Focus me — red ring, ink rule</label>
+      <input id="demo-input" type="text" placeholder="16px Source Serif input">
+    </div>
+    <div class="field" style="padding-top:30px">
+      <button class="btn">Primary</button>
+      <button class="btn ghost">Secondary</button>
+      <button class="btn pill">Pill</button>
+    </div>
+  </div>
+
+  <div class="tags">
+    <span class="tag">Editorial</span>
+    <span class="tag">Serif</span>
+    <span class="tag">Long-form</span>
+    <span class="tag">Print-inspired</span>
+  </div>
+</section>
+
+<section id="motion">
+  <span class="kicker">04 — Motion</span>
+  <h2>Settled, not animated</h2>
+  <p class="lede">150ms for hovers and underlines, 250ms for card transitions. No parallax, no looping sweeps — the slow blinking red dot up top is the kit's only animation. Everything above already demonstrates the hover states.</p>
+</section>
+
+<footer>
+  <span class="brand">ReddTools</span>
+  <span class="kicker" style="margin:0">Built by Redd Group</span>
+</footer>
+
+</body>
+</html>
