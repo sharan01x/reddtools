@@ -437,4 +437,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Suits both light- and dark-mode desktops: the soft mist flatters light UI chrome, while the darker hillside and stream shadows give the frame enough depth to sit comfortably behind dark themes. The even upper sky and open meadow keep menu bars, widgets, clock overlays and a full dock legible in every corner — nothing in the image competes with your windows. On standard 16:9 and 16:10 screens the composition sits without cropping, and the horizontal banding of fog extends naturally across multi-monitor setups. Pair it with sage, slate or warm-grey desktop accents, a paper-toned editor theme, or lift the green-gold-mist triad into UI work. Ideal for writers, readers and anyone who wants their workspace to open on quiet rather than noise.',
   },
+  {
+    file: '/wallpapers/arctic-fox-first-snow.jpg',
+    slug: 'arctic-fox-first-snow',
+    title: 'Arctic Fox in First Snow',
+    seoTitle: 'Arctic Fox Wallpaper — Calm Snowfield Wildlife Desktop Background (1344×768)',
+    tags: ['Animals', 'Fox', 'Snow', 'Winter', 'Calm'],
+    theme: 'animals',
+    width: 1344,
+    height: 768,
+    description:
+      'A lone arctic fox pauses on a fresh snowfield at soft dawn, its thick white winter coat edged with pale pink-gold low sunlight while the rest of the frame dissolves into a quiet wash of white and powder blue. The composition keeps the animal deliberately small within the wide open tundra, so the scene reads as a breath of cold morning air rather than a close-up portrait — generous negative space in the pale sky leaves the upper half of the image almost empty and completely legible. The palette is restrained and wintry: warm blush light along the fox and the snow ripples, everything else cool, soft and low-contrast. The mood is calm and watchful, in the tradition of clean wildlife photography that sits quietly behind a working screen.',
+    useCase:
+      'The near-empty upper sky makes this especially good for layouts where menu bars, clocks and widgets live at the top of the screen. The fox anchors the lower third, so a dock or taskbar along the bottom still leaves the subject visible. Pair it with slate, ice-blue or warm-grey UI accents; it flatters both light and dark themes, since the snow stays soft under light chrome and the dawn shadows hold depth behind dark ones. A strong pick for writers, photographers and anyone who wants a touch of seasonal quiet on the desktop.',
+  },
 ]
