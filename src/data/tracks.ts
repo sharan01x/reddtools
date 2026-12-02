@@ -762,6 +762,20 @@ export const tracks: Track[] = [
     attribution: 'Created for this collection — not used in a video',
     keywords: ["free contemplative piano background music", "calm piano instrumental royalty free music", "melancholy piano free download mp3", "free background music for videos"],
   },
+  {
+    file: '/music/desert-blues-guitar.mp3',
+    slug: 'desert-blues-guitar',
+    title: 'Desert Blues Guitar',
+    seoTitle: 'Desert Blues Guitar Instrumental — Free Background Music for Edits',
+    duration: '3:59',
+    seconds: 239,
+    tags: ["Blues", "Guitar", "Acoustic", "Instrumental"],
+    description: 'An intricate fingerstyle acoustic blues guitar piece in F major at 100 BPM — crisp hammer-ons, pull-offs and melodic slides with expressive bends over a bright, woody tone. Evocative desert-road ambience for travel edits, road-trip footage and reflective B-roll.',
+    useCase: 'The solo fingerstyle guitar carries a warm, unhurried blues mood — ideal for travel documentaries, road-trip montages, craft and artisan footage, or any edit that wants character without vocals. It layers cleanly under voiceover thanks to its minimal arrangement.',
+    closing: 'At 3:59, Desert Blues Guitar is easy to loop or trim to fit your edit. The MP3 download above is free for personal and commercial use. It is one of 57 tracks in a collection we made ourselves — see the neighbouring tracks below for similar moods, or the music index for the full library.',
+    attribution: 'Created for this collection — not used in a video',
+    keywords: ["free desert blues background music", "acoustic blues guitar royalty free music", "fingerstyle guitar free download mp3", "free background music for videos"],
+  },
 ];
 
 export const trackBySlug = new Map(tracks.map((t) => [t.slug, t]));
