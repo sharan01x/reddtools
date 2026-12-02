@@ -451,4 +451,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The near-empty upper sky makes this especially good for layouts where menu bars, clocks and widgets live at the top of the screen. The fox anchors the lower third, so a dock or taskbar along the bottom still leaves the subject visible. Pair it with slate, ice-blue or warm-grey UI accents; it flatters both light and dark themes, since the snow stays soft under light chrome and the dawn shadows hold depth behind dark ones. A strong pick for writers, photographers and anyone who wants a touch of seasonal quiet on the desktop.',
   },
+  {
+    file: '/wallpapers/sediment-drift-abstract.jpg',
+    slug: 'sediment-drift-abstract',
+    title: 'Sediment Drift Abstract',
+    seoTitle: 'Sediment Drift Abstract Wallpaper — Layered Slate, Teal & Sand Desktop Background (1344×768)',
+    tags: ['Abstract', 'Strata', 'Slate', 'Teal', 'Coral', 'Generative'],
+    theme: 'abstract',
+    width: 1344,
+    height: 768,
+    description:
+      'A layered generative composition that reads like sediment seen mid-drift: broad, smooth bands of deep slate blue, dusty teal, warm sand, terracotta and pale rose sweeping diagonally across the frame, each layer edged with a fine cut-paper relief line so the whole surface feels built up over time rather than painted at once. A single thin luminous gold filament threads through the centre of the drift — the only bright accent, small enough to reward a second look without ever pulling focus from the flow. The palette leans cool on the left and warms toward sand and coral on the right, so the frame reads as a current of colour rather than a pattern, and the matte paper-like finish with subtle grain keeps the wide fields from banding on large panels. No text, no glow signature, no hard focal point: ordered colour in slow motion, sitting comfortably between cobalt fold and ochre slipstream in the collection.',
+    useCase:
+      'A forgiving, low-competition backdrop for dense desktops: the smooth diagonal flow gives icons, widgets, menu bars and a full dock stable ground on macOS, Windows and Linux, and the even tonality keeps both white and black system text legible anywhere in the frame. The layered relief adds enough depth for dark mode while the sand and rose bands flatter light chrome, so it works across theme switches without editing. The horizontal drift extends naturally on ultrawide and multi-monitor layouts. Pair it with teal, slate or coral UI accents, a low-contrast editor theme, or lift the slate-teal-sand-rose stack straight into a design-system palette — the composition is effectively a colour-scheme reference. Ideal for designers, developers and anyone who wants structure with warmth behind their windows for eight-hour stretches.',
+  },
 ]
