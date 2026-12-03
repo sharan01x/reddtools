@@ -465,4 +465,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'A forgiving, low-competition backdrop for dense desktops: the smooth diagonal flow gives icons, widgets, menu bars and a full dock stable ground on macOS, Windows and Linux, and the even tonality keeps both white and black system text legible anywhere in the frame. The layered relief adds enough depth for dark mode while the sand and rose bands flatter light chrome, so it works across theme switches without editing. The horizontal drift extends naturally on ultrawide and multi-monitor layouts. Pair it with teal, slate or coral UI accents, a low-contrast editor theme, or lift the slate-teal-sand-rose stack straight into a design-system palette — the composition is effectively a colour-scheme reference. Ideal for designers, developers and anyone who wants structure with warmth behind their windows for eight-hour stretches.',
   },
+  {
+    file: '/wallpapers/graphite-helix-abstract.jpg',
+    slug: 'graphite-helix-abstract',
+    title: 'Graphite Helix Abstract',
+    seoTitle: 'Graphite Helix Abstract Wallpaper — Pewter Ribbon on Charcoal Desktop Background',
+    tags: ['Abstract', 'Generative', 'Graphite', 'Charcoal', 'Minimal', 'Monochrome'],
+    theme: 'abstract',
+    width: 1344,
+    height: 768,
+    description:
+      'A monochrome generative composition built around a single slow-twisting helix ribbon of graphite grey, pewter and soft silver folding through a deep charcoal void. The ribbon carries a faint cool-blue rim light along one edge — the only colour in the frame — while a subtle matte grain keeps the wide dark fields from banding on large panels. There is no text, no glow signature and no hard focal point: just one sculptural form turning through negative space, so the eye settles quickly and stays calm. The palette stays deliberately restrained — greys against near-black with one whisper of steel blue — placing it between cobalt fold and sediment drift in the collection: darker than either, and closer to pure monochrome than anything else in the abstract set.',
+    useCase:
+      'A quiet backdrop built for dark mode: the deep charcoal field gives menu bars, docks, widgets and icon grids near-invisible ground on macOS, Windows and Linux, while the lighter pewter ribbon adds just enough structure to keep the desktop from feeling empty. The single-edge blue rim light pairs naturally with graphite, silver or steel-blue accent colours in editors and system themes. It extends cleanly on ultrawide and multi-monitor layouts because the ribbon stays off-centre. Ideal for developers and designers who want a minimal, distraction-free wallpaper that still reads as composed rather than plain — and as a bonus, the grey-on-charcoal stack works as a neutral palette seed for dark-first UI work.',
+  },
 ]
