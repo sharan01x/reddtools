@@ -479,4 +479,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'A quiet backdrop built for dark mode: the deep charcoal field gives menu bars, docks, widgets and icon grids near-invisible ground on macOS, Windows and Linux, while the lighter pewter ribbon adds just enough structure to keep the desktop from feeling empty. The single-edge blue rim light pairs naturally with graphite, silver or steel-blue accent colours in editors and system themes. It extends cleanly on ultrawide and multi-monitor layouts because the ribbon stays off-centre. Ideal for developers and designers who want a minimal, distraction-free wallpaper that still reads as composed rather than plain — and as a bonus, the grey-on-charcoal stack works as a neutral palette seed for dark-first UI work.',
   },
+  {
+    file: '/wallpapers/fjord-mirror-dawn.jpg',
+    slug: 'fjord-mirror-dawn',
+    title: 'Fjord Mirror at Dawn',
+    seoTitle: 'Fjord Mirror Dawn Wallpaper — Calm Nordic Landscape Background',
+    tags: ['Nature', 'Fjord', 'Dawn', 'Mist', 'Reflection', 'Minimal'],
+    theme: 'nature',
+    width: 1792,
+    height: 1024,
+    description:
+      'A Nordic fjord holds perfectly still in the first minutes of daylight, its surface acting as a second sky beneath steep, snow-dusted cliffs. Low mist drifts in a thin horizontal veil across the far waterline, softening the boundary between rock and reflection so the whole frame reads in gentle layers rather than sharp outlines. The palette stays cool and quiet — pale glacier blue in the upper sky, silver-grey across the water, a single warm band of dawn light grazing the ridge on the right. Composition is deliberately open: the centre of the image is almost empty water, with the cliffs pushed to the edges of the frame. Nothing moves, nothing competes — just the cold, clean hush of a fjord before anyone is awake. It sits alongside tranquil alpine lake and misty pine forest as one of the collection’s calmest nature pieces.',
+    useCase:
+      'The wide, even centre makes this an unusually forgiving desktop backdrop: menu bars at the top, docks at the bottom and a full column of icons down either side all land on low-contrast water or soft sky, so nothing fights your text. It flatters both light and dark themes — the pale sky blends under light chrome, while the deeper reflected water gives dark mode enough depth to feel grounded. Pair it with slate, glacier-blue or warm-grey UI accents, a paper-toned editor theme, or pull the blue-silver-warm-light triad into a dashboard palette. Because the horizon is a single flat horizontal line, it stretches naturally across ultrawide and dual-monitor setups, and it is an obvious pick for writers, developers and anyone who wants a workspace that opens on stillness rather than colour.',
+  },
 ]
