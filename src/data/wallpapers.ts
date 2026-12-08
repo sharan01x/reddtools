@@ -493,4 +493,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The wide, even centre makes this an unusually forgiving desktop backdrop: menu bars at the top, docks at the bottom and a full column of icons down either side all land on low-contrast water or soft sky, so nothing fights your text. It flatters both light and dark themes — the pale sky blends under light chrome, while the deeper reflected water gives dark mode enough depth to feel grounded. Pair it with slate, glacier-blue or warm-grey UI accents, a paper-toned editor theme, or pull the blue-silver-warm-light triad into a dashboard palette. Because the horizon is a single flat horizontal line, it stretches naturally across ultrawide and dual-monitor setups, and it is an obvious pick for writers, developers and anyone who wants a workspace that opens on stillness rather than colour.',
   },
+  {
+    file: '/wallpapers/sea-otter-kelp-forest.jpg',
+    slug: 'sea-otter-kelp-forest',
+    title: 'Sea Otter on Still Kelp Water',
+    seoTitle: 'Sea Otter Wallpaper — Calm Kelp Water Wildlife Desktop Background (1792×1024)',
+    tags: ['Animals', 'Otter', 'Ocean', 'Kelp', 'Calm', 'Minimal'],
+    theme: 'animals',
+    width: 1792,
+    height: 1024,
+    description:
+      'A sea otter drifts on its back in water calm enough to hold a clean reflection, forepaws folded together at its chest and hind flippers lifted clear of the surface. A loose raft of kelp traces a soft horizontal line across the middle of the frame, and a hazy conifer shoreline sits far behind under a pale, washed morning sky. The camera stays low, almost at water level, so the subject reads at eye height and the ripples spread outward as quiet concentric rings instead of choppy texture. The palette is cool and coastal — emerald-teal water, dark olive kelp, silver-grey mist — with no warm accent competing for attention. Nothing in the frame is text or branding; it is simply a composed wildlife photograph in the calm, uncluttered register of the rest of this collection, and it rewards a longer look at the fur detail without ever demanding one.',
+    useCase:
+      'The upper third is open sky and still water, which makes it an easy home for menu bars, clocks and widgets — but note that this sky is bright, so white icon labels can wash out and dark or shadowed glyphs read better there. The kelp line sits near the vertical middle, and the otter anchors the lower half, so a dock or taskbar along the bottom leaves the animal visible. It is strongest in light mode and on pale, sand or slate-grey desktops; in dark mode the bright horizon becomes a deliberate contrast band. Pair it with teal, seafoam or warm-grey accents, or lift the emerald-silver-olive triad for a coastal dashboard palette. A good fit for calm work machines and for anyone who prefers their wildlife wallpaper quiet and photographic rather than dramatic.',
+  },
 ]
