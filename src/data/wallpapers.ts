@@ -507,4 +507,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The upper third is open sky and still water, which makes it an easy home for menu bars, clocks and widgets — but note that this sky is bright, so white icon labels can wash out and dark or shadowed glyphs read better there. The kelp line sits near the vertical middle, and the otter anchors the lower half, so a dock or taskbar along the bottom leaves the animal visible. It is strongest in light mode and on pale, sand or slate-grey desktops; in dark mode the bright horizon becomes a deliberate contrast band. Pair it with teal, seafoam or warm-grey accents, or lift the emerald-silver-olive triad for a coastal dashboard palette. A good fit for calm work machines and for anyone who prefers their wildlife wallpaper quiet and photographic rather than dramatic.',
   },
+  {
+    file: '/wallpapers/quote-jobs-design-how-it-works.jpg',
+    slug: 'quote-jobs-design-how-it-works',
+    title: 'Design Is How It Works — Steve Jobs',
+    seoTitle: 'Steve Jobs Design Quote Wallpaper — Minimal Dark Typography Desktop Background',
+    tags: ['Quotes', 'Design', 'Steve Jobs', 'Typography', 'Minimal', 'Dark'],
+    theme: 'quotes',
+    width: 1344,
+    height: 768,
+    description:
+      'A quiet, near-black field that fades from deep charcoal into slate blue, with one low band of warm amber light breathing at the bottom edge — the kind of room light you get from a desk lamp after midnight. Centred on it, set in clean Inter, is Steve Jobs’s line from a 2003 New York Times interview: “Design is not just what it looks like and feels like. Design is how it works.” The attribution sits beneath in small monospace caps, the only ornament in the frame. There is no gloss, no gradient flourish, no decorative typeface — just the sentence, well spaced, on a surface calm enough to let you actually read it every time you close a window.',
+    useCase:
+      'Built for people who argue about craft: designers, engineers and product people who want a reminder sitting behind their work rather than a poster on their wall. The dark field keeps menu bars, docks and widgets visually quiet across macOS, Windows and Linux, and the centred text block leaves generous margins so icon columns on either side never collide with it. Amber and slate in the background pair naturally with warm-accented editors and dark UI themes. A good pick for the machine you actually think on, and a mild daily nudge to judge a thing by how it behaves, not only how it appears.',
+  },
 ]
