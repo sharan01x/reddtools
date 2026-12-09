@@ -1,16 +1,24 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { wallpapers, themes, thumbFor } from '../data/wallpapers';
+import { resolutionLabel, aspectLabel, truthfulHeading } from '../lib/wallpaperLabels';
 
-const title = 'Free 4K Wallpapers — Nature, Animals, Abstract & Fractals';
-const description = 'A free collection of 4K desktop wallpapers (3840×2400, 16:10) — nature, wildlife, typography, abstract and fractal art. Download free, no signup.';
+// Collection facts computed from the entries at build time, so this copy never drifts.
+const fourK = wallpapers.filter((w) => resolutionLabel(w) === '4K');
+const hd = wallpapers.filter((w) => resolutionLabel(w) !== '4K');
+const hdSizes = [...new Set(hd.map((w) => `${w.width}×${w.height}`))].sort();
+const fourKSizes = [...new Set(fourK.map((w) => `${w.width}×${w.height} (${aspectLabel(w)})`))];
+const fourKFlat = [...new Set(fourK.map((w) => `${w.width}×${w.height}, ${aspectLabel(w)}`))];
+
+const title = 'Free HD & 4K Wallpapers — Nature, Animals & Abstract';
+const description = 'Free HD and 4K desktop wallpapers — nature, wildlife, quotes, abstract and fractal art, each labelled with its real resolution. Download free, no signup.';
 const canonicalPath = '/wallpapers/';
 
 const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Free 4K Desktop Wallpapers — ReddTools',
+    name: 'Free HD & 4K Desktop Wallpapers — ReddTools',
     url: 'https://reddtools.com/wallpapers/',
     description,
     isPartOf: { '@type': 'WebSite', name: 'ReddTools', url: 'https://reddtools.com' },
@@ -37,13 +45,13 @@ const jsonLd = [
 ];
 ---
 
-<Layout title={title} description={description} activeNav="wallpapers" canonicalPath={canonicalPath} jsonLd={jsonLd} keywords={['free 4k wallpapers', '4k desktop wallpapers', 'desktop wallpaper download', 'nature wallpaper', 'animal wallpaper', 'minimal typography wallpaper', '4k desktop background', '16:10 wallpaper']}>
+<Layout title={title} description={description} activeNav="wallpapers" canonicalPath={canonicalPath} jsonLd={jsonLd} keywords={['free 4k wallpapers', '4k desktop wallpapers', 'desktop wallpaper download', 'nature wallpaper', 'animal wallpaper', 'minimal typography wallpaper', '4k desktop background', 'hd desktop wallpaper']}>
   <section class="wp-hero">
     <div class="section-label">Wallpapers</div>
-    <h1>Free 4K Desktop Wallpapers, Made By Us</h1>
+    <h1>Free Desktop Wallpapers, Made By Us</h1>
     <p class="hero-subtitle">
       Every wallpaper in this collection was created in-house by the Redd Group team — nature scenes,
-      wildlife, minimal typography, abstract gradients, and fractal art, all at 3840×2400 — full 4K, 16:10. Free to download, free to use,
+      wildlife, minimal typography, abstract gradients, and fractal art. {fourK.length} of the {wallpapers.length} wallpapers are full 4K, {fourKFlat.join(' or ')}; the rest are HD, labelled with their real size. Free to download, free to use,
       no signup required.
     </p>
   </section>
@@ -58,18 +66,18 @@ const jsonLd = [
     {wallpapers.map((w) => (
       <article class="wp-card" id={`theme-${w.theme}`}>
         <a class="wp-thumb-link" href={`/wallpapers/${w.slug}/`}>
-          <img class="wp-thumb" src={thumbFor(w)} alt={w.title} width="640" height="400" loading="lazy" decoding="async" />
+          <img class="wp-thumb" src={thumbFor(w)} alt={w.title} loading="lazy" decoding="async" />
         </a>
         <div class="wp-card-body">
-          <h2><a class="wp-link" href={`/wallpapers/${w.slug}/`}>{w.seoTitle}</a></h2>
+          <h2><a class="wp-link" href={`/wallpapers/${w.slug}/`}>{truthfulHeading(w)}</a></h2>
           <p class="wp-desc">{w.description.slice(0, 150)}…</p>
           <div class="wp-tags">
-            <span class="wp-res-tag">4K</span>
+            <span class="wp-res-tag">{resolutionLabel(w)} · {aspectLabel(w)}</span>
             <span class="wp-theme-tag">{w.theme}</span>
             {w.tags.slice(0, 3).map((tag) => <span class="wp-tag">{tag}</span>)}
           </div>
           <div class="wp-actions">
-            <a href={w.file} download class="download-btn">Download 4K JPG</a>
+            <a href={w.file} download class="download-btn">Download {resolutionLabel(w)} JPG</a>
             <a href={`/wallpapers/${w.slug}/`} class="page-btn">Wallpaper page →</a>
           </div>
         </div>
@@ -95,8 +103,9 @@ const jsonLd = [
       mockups and presentations.
     </p>
     <p>
-      Each wallpaper is a 3840×2400 (16:10) JPG — full 4K, so it holds up on a 27-inch display
-      and still looks right on a 5K panel scaled down. Because we optimise the JPGs carefully,
+      Each wallpaper is a single JPG labelled with its real pixel dimensions. The {fourK.length} full-4K wallpapers are {fourKSizes.join(', ')} — enough to hold up on a 27-inch display
+      and still look right on a 5K panel scaled down. The other {hd.length} are HD at {hdSizes.join(', ')}, which suits
+      standard laptop and desktop screens. Because we optimise the JPGs carefully,
       most files stay well under 1MB rather than the multi-megabyte monsters some sites push,
       and the grid above loads lightweight WebP thumbnails instead of the full files.
       Every wallpaper also gets its own page with the story behind the image,

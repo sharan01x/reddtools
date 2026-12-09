@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { wallpapers } from '../../data/wallpapers';
+import { resolutionLabel, aspectLabel, truthfulHeading } from '../../lib/wallpaperLabels';
 
 export function getStaticPaths() {
   return wallpapers.map((w) => ({
@@ -15,10 +16,13 @@ const prev = wallpapers[(idx - 1 + wallpapers.length) % wallpapers.length];
 const next = wallpapers[(idx + 1) % wallpapers.length];
 
 const canonicalPath = `/wallpapers/${w.slug}/`;
-// Keep titles inside the 60-char SERP budget: "<Wallpaper Name> — 4K Wallpaper".
-const titleFull = `${w.title} — 4K Wallpaper`;
-const title = titleFull.length <= 60 ? titleFull : `${w.title.split(' — ')[0]} — 4K Wallpaper`;
-const description = `${w.title} — free 4K ${w.theme} desktop wallpaper (${w.width}×${w.height}). Download the JPG, no signup required.`;
+// Labels derive from the entry's real dimensions: "4K" only at width >= 3840.
+const res = resolutionLabel(w);
+const aspect = aspectLabel(w);
+// Keep titles inside the 60-char SERP budget: "<Wallpaper Name> — <HD|4K> Wallpaper".
+const titleFull = `${w.title} — ${res} Wallpaper`;
+const title = titleFull.length <= 60 ? titleFull : `${w.title.split(' — ')[0]} — ${res} Wallpaper`;
+const description = `${w.title} — free ${res} ${w.theme} desktop wallpaper (${w.width}×${w.height}, ${aspect}). Download the JPG, no signup required.`;
 
 const jsonLd = [
   {
@@ -57,15 +61,15 @@ const jsonLd = [
   canonicalPath={canonicalPath}
   jsonLd={jsonLd}
   activeNav="wallpapers"
-  keywords={[`${w.tags[0].toLowerCase()} wallpaper`, 'free 4k desktop wallpaper', `${w.theme} wallpaper`, '4k wallpaper download', 'free desktop background']}
+  keywords={[`${w.tags[0].toLowerCase()} wallpaper`, `free ${res.toLowerCase()} desktop wallpaper`, `${w.theme} wallpaper`, `${res.toLowerCase()} wallpaper download`, 'free desktop background']}
   breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'Wallpapers', href: '/wallpapers/' }, { name: w.title }]}
 >
   <section class="wp-hero">
-    <div class="section-label">Free 4K Wallpaper · {w.width}×{w.height} · 16:10</div>
-    <h1>{w.seoTitle}</h1>
+    <div class="section-label">Free {res} Wallpaper · {w.width}×{w.height} · {aspect}</div>
+    <h1>{truthfulHeading(w)}</h1>
     <img class="wp-full" src={w.file} alt={w.title} width={w.width} height={w.height} />
     <div class="wp-actions">
-      <a href={w.file} download class="download-btn">Download 4K JPG — Free</a>
+      <a href={w.file} download class="download-btn">Download {res} JPG — Free</a>
       <span class="licence-note">Personal & commercial use · No attribution · No watermark</span>
     </div>
   </section>
@@ -79,7 +83,7 @@ const jsonLd = [
     <p>
       This wallpaper was created in-house by the Redd Group team using AI-assisted image generation,
       then selected and finished by us — so we hold the rights, and we can share it freely. Download the
-      3840×2400 JPG above with one click: no signup, no email capture, no watermark, and no attribution required.
+      {w.width}×{w.height} JPG above with one click: no signup, no email capture, no watermark, and no attribution required.
       Use it on your desktop, laptop, or in mockups and presentations. The only thing we ask is that
       you don't resell the image itself or republish it on wallpaper aggregators as your own.
     </p>
