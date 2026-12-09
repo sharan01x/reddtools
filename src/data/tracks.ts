@@ -776,6 +776,20 @@ export const tracks: Track[] = [
     attribution: 'Created for this collection — not used in a video',
     keywords: ["free desert blues background music", "acoustic blues guitar royalty free music", "fingerstyle guitar free download mp3", "free background music for videos"],
   },
+  {
+    file: '/music/gamelan-bali-ambient.mp3',
+    slug: 'gamelan-bali-ambient',
+    title: 'Gamelan Bali Ambient',
+    seoTitle: 'Gamelan Bali Ambient — Free Indonesian Gamelan Background Music',
+    duration: '3:00',
+    seconds: 180,
+    tags: ["Gamelan", "World", "Ambient", "Meditative"],
+    description: 'A shimmering gamelan-inspired piece built from interlocking bronze metallophone figures and slow gong cycles. The layered, cyclical patterns create a meditative, slightly hypnotic atmosphere with a clean modern mix rather than a field recording sound.',
+    useCase: 'The bright metallic textures and repeating cycles suit travel and culture documentaries, wellness and yoga footage, spa or retreat branding, and calm B-roll that needs character without vocals. It sits well under voiceover at low volume and loops cleanly for longer scenes.',
+    closing: 'At 3:00, Gamelan Bali Ambient is easy to loop or trim to fit your edit. The MP3 download above is free for personal and commercial use. It is one of 58 tracks in a collection we made ourselves — see the neighbouring tracks below for similar moods, or the music index for the full library.',
+    attribution: 'Created for this collection — not used in a video',
+    keywords: ["free gamelan background music", "indonesian gamelan royalty free music", "balinese metallophone ambient free download mp3", "free background music for videos"],
+  },
 ];
 
 export const trackBySlug = new Map(tracks.map((t) => [t.slug, t]));
