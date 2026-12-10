@@ -521,4 +521,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Built for people who argue about craft: designers, engineers and product people who want a reminder sitting behind their work rather than a poster on their wall. The dark field keeps menu bars, docks and widgets visually quiet across macOS, Windows and Linux, and the centred text block leaves generous margins so icon columns on either side never collide with it. Amber and slate in the background pair naturally with warm-accented editors and dark UI themes. A good pick for the machine you actually think on, and a mild daily nudge to judge a thing by how it behaves, not only how it appears.',
   },
+  {
+    file: '/wallpapers/verdant-contour-abstract.jpg',
+    slug: 'verdant-contour-abstract',
+    title: 'Verdant Contour Abstract',
+    seoTitle: 'Green Abstract Wallpaper — Minimal Topographic Contour Desktop Background (1344×768)',
+    tags: ['Abstract', 'Minimal', 'Topographic', 'Green', 'Contour', 'Light'],
+    theme: 'abstract',
+    width: 1344,
+    height: 768,
+    description:
+      'Fine topographic contour lines sweep in from the lower left and gather into a dense ridge of deep forest green, then loosen and fade as they climb toward the upper right, where the frame opens into bare warm ivory. The linework is drawn like a surveyor’s map rather than a landscape: nothing in it is literal, yet the rhythm of the curves reads unmistakably as terrain. Colour runs in three quiet steps — near-black pine at the base, a wide mid-band of sage and mint, and a cream ground that carries almost a paper texture — so the piece feels printed rather than rendered. The composition is deliberately unbalanced, leaving the whole upper-right quadrant empty. It sits alongside the collection’s other abstract studies but is the only one built from line density rather than colour blocks or gradients, which makes it the lightest and most airy of the group.',
+    useCase:
+      'Because the empty upper-right quadrant is genuinely plain cream, it is the natural home for menu bars, clocks and status widgets — and dark glyphs read cleanly there instead of fighting a busy background. The contour mass stays in the lower left, so a dock or taskbar along the bottom sits against mid-green texture rather than detail, and desktop icons there remain legible. This is a light-mode wallpaper first: pair it with forest, sage or olive accents and a pale editor theme, or lift the pine-sage-ivory triad into a chart palette for dashboards. It also works as a quiet backdrop for design and writing work where the screen should recede — a map of nothing in particular, keeping the edges calm and the centre of attention on the work itself.',
+  },
 ]
