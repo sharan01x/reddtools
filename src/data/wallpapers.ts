@@ -535,4 +535,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Because the empty upper-right quadrant is genuinely plain cream, it is the natural home for menu bars, clocks and status widgets — and dark glyphs read cleanly there instead of fighting a busy background. The contour mass stays in the lower left, so a dock or taskbar along the bottom sits against mid-green texture rather than detail, and desktop icons there remain legible. This is a light-mode wallpaper first: pair it with forest, sage or olive accents and a pale editor theme, or lift the pine-sage-ivory triad into a chart palette for dashboards. It also works as a quiet backdrop for design and writing work where the screen should recede — a map of nothing in particular, keeping the edges calm and the centre of attention on the work itself.',
   },
+  {
+    file: '/wallpapers/violet-phoenix-fractal.jpg',
+    slug: 'violet-phoenix-fractal',
+    title: 'Violet Phoenix Fractal',
+    seoTitle: 'Violet Phoenix Fractal Wallpaper — Dark Generative Math Desktop Background (1344×768)',
+    tags: ['Fractals', 'Generative', 'Dark', 'Violet', 'Indigo', 'Mathematics'],
+    theme: 'fractals',
+    width: 1344,
+    height: 768,
+    description:
+      'A Phoenix set resolved into feathery filaments of violet and indigo, each barb branching into smaller and smaller echoes of the parent spiral until the detail thins to a soft rose haze at the tips. The core holds a near-black vortex, and the recursion unwinds outward from it in long curved sweeps rather than tight curls, which gives the piece a sense of slow motion instead of starburst energy. Colour is built in three restrained steps — deep indigo field, luminous violet mid-tones, pale lavender highlights — with a slight drift toward rose where the filaments overlap. Unlike the sharper geometric entries in this series, the rendering leans soft and atmospheric: edges are feathered, gradients are wide, and the whole frame sits behind a gentle darkness. There is no text, no signature, no ornament of any kind. The mood is late-evening and contemplative, closer to a long exposure than to a screensaver, and the mathematics underneath stays visible without being announced.',
+    useCase:
+      'Built for dark mode. The near-black field merges with window chrome, menu bars and docks on macOS, Windows and Linux, so the fractal appears to grow out of the desktop rather than sit on top of it. Dense detail gathers in a roughly circular mass in the middle of the frame and the four corners stay genuinely dark and empty, which leaves clean room for icon columns, a bottom dock and side widgets without collision. Light glyphs and white menu text read well across the whole surface. Pair it with violet, indigo or cool-grey UI accents, a dark editor theme, and carry the lavender highlights into your terminal palette for a coordinated setup. Suited to developers, mathematicians and designers who want a generative backdrop with some warmth to it — something that rewards a glance during a long compile without ever competing with the window in front of it.',
+  },
 ]
