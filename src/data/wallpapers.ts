@@ -549,4 +549,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Built for dark mode. The near-black field merges with window chrome, menu bars and docks on macOS, Windows and Linux, so the fractal appears to grow out of the desktop rather than sit on top of it. Dense detail gathers in a roughly circular mass in the middle of the frame and the four corners stay genuinely dark and empty, which leaves clean room for icon columns, a bottom dock and side widgets without collision. Light glyphs and white menu text read well across the whole surface. Pair it with violet, indigo or cool-grey UI accents, a dark editor theme, and carry the lavender highlights into your terminal palette for a coordinated setup. Suited to developers, mathematicians and designers who want a generative backdrop with some warmth to it — something that rewards a glance during a long compile without ever competing with the window in front of it.',
   },
+  {
+    file: '/wallpapers/desert-dune-sunset-sweep.jpg',
+    slug: 'desert-dune-sunset-sweep',
+    title: 'Desert Dune Sunset Sweep',
+    seoTitle: 'Desert Dune Sunset Wallpaper — Warm Golden Hour Landscape Desktop Background (1344×768)',
+    tags: ['Nature', 'Desert', 'Dunes', 'Sunset', 'Golden Hour', 'Minimal'],
+    theme: 'nature',
+    width: 1344,
+    height: 768,
+    description:
+      'Wind-carved dunes roll across the frame in long curved ridgelines, each crest catching the last low sun while the lee slopes fall into cool shadow. The sand moves through apricot, deep amber and terracotta toward the foreground, and behind it a pale lavender-gold sky fades to soft haze at the horizon, so the whole scene reads in warm, unhurried bands rather than sharp detail. There is no clutter in the frame — no figures, no footprints, no text — just the geometry of dune against sky and the clean separation of light and shadow along each ridge. The composition pushes its strongest crest to the right and leaves the upper sky wide and empty, giving the eye somewhere calm to rest. It sits beside the collection’s quieter nature pieces but is the warmest of them: where the fjord and alpine lake stay cool and blue, this one is all late-afternoon gold.',
+    useCase:
+      'The broad, uncluttered sky across the top third makes this a forgiving backdrop for menu bars, clocks and status widgets, while the empty upper area keeps them readable instead of busy. The dune mass runs along the lower half, so a dock or taskbar sits over textured sand rather than empty field and desktop icons there stay legible. It flatters warm-lit work setups in both themes — with light chrome it reads as a gentle gold wash, and under dark mode the deeper foreground brings enough weight to ground widgets. Pair it with amber, terracotta or camel UI accents, a warm paper-toned editor theme, or lift the apricot-sand-lavender-gold triad into a palette for dashboards and slide decks. A natural pick for anyone who wants a desktop that opens on warmth and space rather than colour noise.',
+  },
 ]
