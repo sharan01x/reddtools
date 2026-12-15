@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReddTools Design System — Swiss Grid — Live Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FFFFFF;
+    --paper-alt: #F2F2F2;
+    --ink: #111111;
+    --ink-soft: #555555;
+    --ink-faint: #8A8A8A;
+    --rule: #D9D9D9;
+    --signal-red: #E30613;
+    --ok: #00703C;
+    --warn: #B25E00;
+    --font-sans: 'Archivo', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --font-mono: 'Space Mono', 'SF Mono', Menlo, monospace;
+    --gutter: 24px;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-font-smoothing: antialiased; }
+  body {
+    margin: 0; padding: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--font-sans); font-size: 16px; line-height: 1.6;
+    font-variant-numeric: tabular-nums;
+  }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+  ::selection { background: rgba(227, 6, 19, 0.15); }
+  a { color: var(--signal-red); text-decoration: none; }
+  a:hover { color: var(--ink); }
+
+  .label {
+    font-family: var(--font-sans); font-size: 11px; font-weight: 500;
+    text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-faint);
+  }
+  .rule { border: 0; border-top: 1px solid var(--rule); margin: 0; }
+
+  /* index bar */
+  .index-bar {
+    border-bottom: 1px solid var(--rule);
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 0;
+  }
+  .index-bar .brand { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; }
+  .index-bar .right { display: flex; gap: 12px; align-items: center; }
+  .live-dot { display: inline-block; width: 6px; height: 6px; background: var(--signal-red); animation: pulse 2s linear infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+
+  /* hero */
+  .hero { padding: 64px 0 48px; border-bottom: 1px solid var(--rule); }
+  .hero-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gutter); align-items: end; }
+  .hero-main { grid-column: span 12; }
+  .hero-side { grid-column: span 12; }
+  @media (min-width: 900px) {
+    .hero-main { grid-column: span 8; }
+    .hero-side { grid-column: 10 / span 3; }
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 700; line-height: 0.95;
+    letter-spacing: -0.03em; margin: 16px 0 0; max-width: 13ch;
+  }
+  .hero p { font-size: 20px; line-height: 1.5; color: var(--ink-soft); margin: 24px 0 0; max-width: 52ch; }
+  .hero-side .num {
+    font-size: 72px; font-weight: 700; line-height: 1; letter-spacing: -0.04em; display: block;
+  }
+  .hero-side p { font-size: 14px; margin: 8px 0 0; }
+
+  section { padding: 64px 0; border-bottom: 1px solid var(--rule); }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
+  h2 { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; margin: 8px 0 0; }
+  .lede { font-size: 20px; line-height: 1.5; color: var(--ink-soft); max-width: 60ch; margin: 0 0 32px; }
+  h3 { font-size: 22px; font-weight: 500; letter-spacing: -0.01em; margin: 0; }
+
+  /* colour */
+  .chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px; }
+  .chip { border: 1px solid var(--rule); }
+  .chip .swatch { height: 64px; border-bottom: 1px solid var(--rule); }
+  .chip .meta { padding: 12px; }
+  .chip .meta b { display: block; font-size: 13px; font-weight: 500; }
+  .chip .meta code { font-family: var(--font-mono); font-size: 11px; color: var(--ink-faint); }
+
+  /* type ramp */
+  .ramp > div { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+  .ramp > div:last-child { border-bottom: 0; }
+  @media (min-width: 768px) {
+    .ramp > div { grid-template-columns: 200px 1fr; gap: var(--gutter); align-items: baseline; }
+  }
+  .t-display { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; line-height: 0.95; letter-spacing: -0.03em; }
+  .t-h2 { font-size: 40px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
+  .t-h3 { font-size: 22px; font-weight: 500; }
+  .t-lede { font-size: 20px; color: var(--ink-soft); }
+  .t-body { font-size: 16px; }
+  .t-small { font-size: 14px; color: var(--ink-soft); }
+  .t-data { font-family: var(--font-mono); font-size: 13px; }
+
+  /* stats */
+  .stats { display: grid; grid-template-columns: 1fr; gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+  @media (min-width: 768px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+  .stat { background: var(--paper); padding: 24px; }
+  .stat .fig { font-family: var(--font-mono); font-size: 32px; font-weight: 700; letter-spacing: -0.02em; margin: 8px 0 4px; }
+  .stat .delta { font-size: 13px; color: var(--ink-soft); }
+  .up { color: var(--ok); }
+  .down { color: var(--warn); }
+
+  /* cards */
+  .cards { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  @media (min-width: 768px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+  .card {
+    border: 1px solid var(--rule); padding: 24px; background: var(--paper);
+    transition: border-color 200ms linear;
+  }
+  .card:hover { border-color: var(--ink); }
+  .card:hover h3 { color: var(--signal-red); }
+  .card h3 { transition: color 200ms linear; }
+  .card p { font-size: 14px; color: var(--ink-soft); margin: 12px 0 0; }
+  .card .label { display: block; margin-bottom: 12px; }
+
+  /* table */
+  table { width: 100%; border-collapse: collapse; margin-top: 32px; }
+  th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--rule); font-size: 14px; }
+  th { background: var(--paper-alt); font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-soft); }
+  td.num, th.num { text-align: right; font-family: var(--font-mono); font-size: 13px; }
+  tbody tr:hover { background: var(--paper-alt); }
+
+  /* controls */
+  .controls { display: grid; grid-template-columns: 1fr; gap: 32px; margin-top: 32px; }
+  @media (min-width: 768px) { .controls { grid-template-columns: 1fr 1fr; align-items: end; } }
+  .field label { display: block; margin-bottom: 8px; }
+  .field input {
+    font-family: var(--font-sans); font-size: 16px; width: 100%;
+    background: var(--paper); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 0; padding: 12px;
+    outline: none; transition: border-color 100ms linear;
+  }
+  .field input:focus { border-color: var(--ink); outline: 2px solid var(--signal-red); outline-offset: 2px; }
+  .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; font-family: var(--font-sans); font-size: 15px; font-weight: 500;
+    padding: 12px 24px; border: 1px solid var(--ink); border-radius: 0; cursor: pointer;
+    background: var(--ink); color: #fff; transition: background 100ms linear, border-color 100ms linear;
+  }
+  .btn:hover { background: var(--signal-red); border-color: var(--signal-red); }
+  .btn.ghost { background: transparent; color: var(--ink); }
+  .btn.ghost:hover { background: var(--paper-alt); border-color: var(--ink); color: var(--ink); }
+
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 32px; }
+  .tag {
+    font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em;
+    border: 1px solid var(--rule); padding: 4px 10px; color: var(--ink-soft);
+  }
+
+  footer { padding: 32px 0 64px; }
+  .foot-grid { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; flex-wrap: wrap; }
+  footer .brand { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="index-bar">
+    <span class="brand">ReddTools / DS-03</span>
+    <span class="right">
+      <span class="label">Swiss Grid</span>
+      <span class="live-dot" aria-label="live"></span>
+    </span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <span class="label">International Typographic Style · Kit Preview</span>
+      <h1>Order, made visible.</h1>
+      <p>One grotesque, a strict twelve-column grid, an eight-pixel baseline and a single signal red. Nothing else gets a vote.</p>
+    </div>
+    <div class="hero-side">
+      <span class="label">Grid</span>
+      <span class="num">12</span>
+      <p>columns · 24px gutter · flush left</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="label">01 — Colour</span>
+        <h2>Ink, paper, one signal</h2>
+      </div>
+      <span class="label">9 tokens</span>
+    </div>
+    <p class="lede">Neutrals carry the page. Red is a signal — active state, links, focus — used roughly once per viewport.</p>
+    <div class="chips">
+      <div class="chip"><div class="swatch" style="background:#FFFFFF"></div><div class="meta"><b>paper</b><code>#FFFFFF</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#F2F2F2"></div><div class="meta"><b>paper-alt</b><code>#F2F2F2</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#111111"></div><div class="meta"><b>ink</b><code>#111111</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#555555"></div><div class="meta"><b>ink-soft</b><code>#555555</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#8A8A8A"></div><div class="meta"><b>ink-faint</b><code>#8A8A8A</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#D9D9D9"></div><div class="meta"><b>rule</b><code>#D9D9D9</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#E30613"></div><div class="meta"><b>signal-red</b><code>#E30613</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#00703C"></div><div class="meta"><b>ok</b><code>#00703C</code></div></div>
+      <div class="chip"><div class="swatch" style="background:#B25E00"></div><div class="meta"><b>warn</b><code>#B25E00</code></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="label">02 — Typography</span>
+        <h2>The type ramp</h2>
+      </div>
+      <span class="label">Archivo + Space Mono</span>
+    </div>
+    <p class="lede">Archivo 700 for display, 400/500 for text, Space Mono for anything that is data. Tight tracking at size, wide tracking on labels.</p>
+    <div class="ramp">
+      <div><span class="label">display · archivo 700 · clamp</span><span class="t-display">Order, made visible</span></div>
+      <div><span class="label">h2 · archivo 700 · 40px</span><span class="t-h2">The grid is the design</span></div>
+      <div><span class="label">h3 · archivo 500 · 22px</span><span class="t-h3">Asymmetry over symmetry</span></div>
+      <div><span class="label">lede · 20px / 1.5</span><span class="t-lede">A lede sets the section's subject in one measured line.</span></div>
+      <div><span class="label">body · 16px / 1.6</span><span class="t-body">Body text runs at 16px over 1.6 with a 68-character measure and ragged-right lines. Hierarchy comes from weight and position, never from colour or decoration — a Swiss page has to survive being photocopied.</span></div>
+      <div><span class="label">small · 14px</span><span class="t-small">Captions, credits and helper copy in a softer ink.</span></div>
+      <div><span class="label">data · space mono 13px</span><span class="t-data">2026-12-15 · 0x5ed76547 · 1,204.00</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="label">03 — Components</span>
+        <h2>Stats, cards, tables</h2>
+      </div>
+      <span class="label">radius 0 · no shadow</span>
+    </div>
+    <p class="lede">Surfaces separate by 1px rules and background shifts. Hover moves the border to ink and the headline to red — nothing lifts, nothing fades.</p>
+
+    <div class="stats">
+      <div class="stat"><span class="label">Visits / 7d</span><div class="fig">41,208</div><div class="delta up">▲ 12.4% wow</div></div>
+      <div class="stat"><span class="label">Kit downloads</span><div class="fig">1,904</div><div class="delta up">▲ 8.1% wow</div></div>
+      <div class="stat"><span class="label">Bounce rate</span><div class="fig">38.6%</div><div class="delta down">▼ 1.2pt wow</div></div>
+      <div class="stat"><span class="label">LCP / mobile</span><div class="fig">1.4s</div><div class="delta">stable</div></div>
+    </div>
+
+    <div class="cards" style="margin-top:32px">
+      <div class="card">
+        <span class="label">Component · Card</span>
+        <h3>Hover the headline</h3>
+        <p>1px rule border, 24px padding, square corners. Hover darkens the border to ink and turns the headline red in 200ms linear.</p>
+      </div>
+      <div class="card">
+        <span class="label">Component · Rule</span>
+        <h3>Edges over centres</h3>
+        <p>Content aligns to column edges. A single empty column of air does more than a box that fills it.</p>
+      </div>
+      <div class="card">
+        <span class="label">Component · Data</span>
+        <h3>Tabular by default</h3>
+        <p>Every figure sits in Space Mono with tabular numerals so columns of numbers line up to the pixel.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th scope="col">Kit</th><th scope="col">Style</th><th scope="col">Released</th><th scope="col" class="num">Downloads</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Technical Minimalism</td><td>Monochrome utility</td><td class="num">2026-11-19</td><td class="num">3,142</td></tr>
+        <tr><td>Warm Editorial</td><td>Serif, print-inspired</td><td class="num">2026-12-01</td><td class="num">2,087</td></tr>
+        <tr><td>Swiss Grid</td><td>International style</td><td class="num">2026-12-15</td><td class="num">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="label">04 — Controls</span>
+        <h2>Inputs and buttons</h2>
+      </div>
+      <span class="label">focus = red ring</span>
+    </div>
+    <div class="controls">
+      <div class="field">
+        <label class="label" for="demo-input">Focus me — ink border, red ring</label>
+        <input id="demo-input" type="text" placeholder="16px Archivo input">
+      </div>
+      <div class="btn-row">
+        <button class="btn">Primary</button>
+        <button class="btn ghost">Secondary</button>
+      </div>
+    </div>
+
+    <div class="tags">
+      <span class="tag">Swiss</span>
+      <span class="tag">Grotesque</span>
+      <span class="tag">Grid</span>
+      <span class="tag">Radius 0</span>
+      <span class="tag">Data-dense</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <span class="brand">ReddTools</span>
+    <span class="label">Swiss Grid · DS-03 · MIT</span>
+  </div>
+</footer>
+
+</body>
+</html>
