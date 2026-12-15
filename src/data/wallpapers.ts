@@ -563,4 +563,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The broad, uncluttered sky across the top third makes this a forgiving backdrop for menu bars, clocks and status widgets, while the empty upper area keeps them readable instead of busy. The dune mass runs along the lower half, so a dock or taskbar sits over textured sand rather than empty field and desktop icons there stay legible. It flatters warm-lit work setups in both themes — with light chrome it reads as a gentle gold wash, and under dark mode the deeper foreground brings enough weight to ground widgets. Pair it with amber, terracotta or camel UI accents, a warm paper-toned editor theme, or lift the apricot-sand-lavender-gold triad into a palette for dashboards and slide decks. A natural pick for anyone who wants a desktop that opens on warmth and space rather than colour noise.',
   },
+  {
+    file: '/wallpapers/atlantic-puffin-sea-cliff.jpg',
+    slug: 'atlantic-puffin-sea-cliff',
+    title: 'Atlantic Puffin on a Sea Cliff',
+    seoTitle: 'Atlantic Puffin Wallpaper — Calm Coastal Wildlife Desktop Background (2048×1152)',
+    tags: ['Animals', 'Puffin', 'Coast', 'Ocean', 'Wildlife', 'Calm'],
+    theme: 'animals',
+    width: 2048,
+    height: 1152,
+    description:
+      'A single Atlantic puffin stands square on a mossy ledge, black back and white breast catching the flat, even light of an overcast coastal morning. The bird holds the right third of the frame; the orange-and-grey beak is the only saturated note in the picture, and it earns the attention it takes. Behind it the sea and distant cliff have gone soft — the depth of field is shallow enough that water and rock dissolve into pale blue-grey haze rather than detail. Colour stays muted and coastal throughout: olive and moss green in the ledge, a ladder of cool grey-blues from mid-water to the whitened sky, a thread of warm ochre at the beak. Nothing is crowded. No text, no watermark, no boat or bird competing in the background — just one subject, a wide calm horizon and open air to the left. It reads as documentary wildlife photography rather than poster art, which is what keeps it restful at full-screen size.',
+    useCase:
+      'The empty left half and the soft upper sky make this forgiving for menu bars, clocks, widgets and a full column of desktop icons, while the puffin anchors the right side and stays clear of most docks. It works in both themes: the bright overcast sky sits comfortably under light chrome, and the deeper greens and greys in the ledge give dark mode somewhere to rest. Pair it with slate, seafoam or olive UI accents, or pull the moss grey-blue ochre triad into an editor or dashboard palette. Because the horizon is flat and the subject is off-centre, it extends naturally across ultrawide and dual-monitor setups. A good fit for anyone who wants a wildlife wallpaper that feels like a quiet observation rather than a decorative statement.',
+  },
 ]
