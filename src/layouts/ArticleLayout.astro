@@ -2,7 +2,8 @@
 import Layout from './Layout.astro';
 
 interface Props {
-  title: string;
+  title: string;        // visible <h1> + JSON-LD headline
+  seoTitle?: string;   // optional shorter <title> tag (fits " — ReddTools" inside 60 chars); defaults to `title`
   description: string;
   canonicalPath: string;
   date: string;
@@ -11,7 +12,7 @@ interface Props {
   keywords?: string[];
 }
 
-const { title, description, canonicalPath, date, readTime, author = 'ReddTools Team', keywords } = Astro.props;
+const { title, seoTitle, description, canonicalPath, date, readTime, author = 'ReddTools Team', keywords } = Astro.props;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -41,7 +42,7 @@ const jsonLd = {
 };
 ---
 
-<Layout title={title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd} keywords={keywords}>
+<Layout title={seoTitle ?? title} description={description} canonicalPath={canonicalPath} jsonLd={jsonLd} keywords={keywords}>
   <article class="article-page">
     <header class="article-header">
       <div class="article-meta">

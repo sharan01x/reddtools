@@ -3,6 +3,7 @@ import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 import RelatedTools from '../../../components/RelatedTools.astro';
 
 const title = 'Text Case Conventions Every Developer Should Know';
+const seoTitle = 'Text Case Conventions for Every Developer';
 const description = 'camelCase, snake_case, kebab-case, PascalCase — when to use each. A guide to naming conventions in programming, APIs, filenames and databases.';
 const canonicalPath = '/blog/text-case-conventions-developers/';
 const date = '2026-08-20';
@@ -10,7 +11,7 @@ const readTime = '11 min read';
 const keywords = ['camelCase', 'snake_case', 'kebab-case', 'PascalCase', 'naming conventions', 'coding standards'];
 ---
 
-<ArticleLayout title={title} description={description} canonicalPath={canonicalPath} date={date} readTime={readTime} keywords={keywords}>
+<ArticleLayout title={title} seoTitle={seoTitle} description={description} canonicalPath={canonicalPath} date={date} readTime={readTime} keywords={keywords}>
   <p>Naming things is one of the hardest problems in computer science — and case conventions are where it gets messy. Should your API endpoint be /user-profile or /userProfile? Should your database column be created_at or createdAt? Should your React component be UserProfile or userProfile?</p>
 
   <p>Getting case conventions right makes your codebase readable, consistent, and professional. Getting them wrong creates friction for every developer who touches your project. This article is a definitive reference for when to use each convention, with real-world examples from major codebases and practical enforcement strategies.</p>

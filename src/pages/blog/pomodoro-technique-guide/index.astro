@@ -3,6 +3,7 @@ import ArticleLayout from '../../../layouts/ArticleLayout.astro';
 import RelatedTools from '../../../components/RelatedTools.astro';
 
 const title = 'The Pomodoro Technique: A Practical Guide to Focused Work';
+const seoTitle = 'The Pomodoro Technique: A Practical Guide';
 const description = 'Struggling with distractions? The Pomodoro Technique is used by millions. Learn to implement the 25/5 focus cycle and adapt it to your workflow.';
 const canonicalPath = '/blog/pomodoro-technique-guide/';
 const date = '2026-08-20';
@@ -10,7 +11,7 @@ const readTime = '13 min read';
 const keywords = ['Pomodoro Technique', 'time management', 'productivity', 'focus', 'procrastination'];
 ---
 
-<ArticleLayout title={title} description={description} canonicalPath={canonicalPath} date={date} readTime={readTime} keywords={keywords}>
+<ArticleLayout title={title} seoTitle={seoTitle} description={description} canonicalPath={canonicalPath} date={date} readTime={readTime} keywords={keywords}>
   <p>In 1987, a university student named Francesco Cirillo was struggling to focus. He grabbed a kitchen timer shaped like a tomato — pomodoro in Italian — set it for 25 minutes, and committed to studying until it rang. That simple act spawned one of the most popular productivity methods in the world: the Pomodoro Technique.</p>
 
   <p>Nearly four decades later, millions of professionals, students, and creatives use Pomodoro to combat distraction, overcome procrastination, and sustain focus through demanding work. This article explains how to implement it, when it works best, the science behind why it works, how teams can adopt it, and how to adapt it to your personal workflow.</p>
