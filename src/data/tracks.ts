@@ -790,6 +790,20 @@ export const tracks: Track[] = [
     attribution: 'Created for this collection — not used in a video',
     keywords: ["free gamelan background music", "indonesian gamelan royalty free music", "balinese metallophone ambient free download mp3", "free background music for videos"],
   },
+  {
+    file: '/music/bluegrass-banjo.mp3',
+    slug: 'bluegrass-banjo',
+    title: 'Bluegrass Banjo',
+    seoTitle: 'Bluegrass Banjo Instrumental — Free Background Music for Edits',
+    duration: '3:00',
+    seconds: 180,
+    tags: ["Bluegrass", "Banjo", "Acoustic", "Instrumental"],
+    description: 'A bright, rolling bluegrass banjo instrumental built on fast three-finger picking patterns over acoustic guitar and a light bass-and-percussion bed. The clean modern production keeps the strings crisp without the crackle of an old field recording — an upbeat, rustic mood that never gets in the way of a voiceover.',
+    useCase: 'The driving banjo roll carries an upbeat, rural character — ideal for travel and road-trip edits, outdoor and nature footage, cooking and craft videos, small-business or farm-to-table branding, and any montage that needs energy with an acoustic, handmade feel. It sits cleanly under narration at low volume.',
+    closing: 'At 3:00, Bluegrass Banjo is easy to loop or trim to fit your edit. The MP3 download above is free for personal and commercial use. It is one of 59 tracks in a collection we made ourselves — see the neighbouring tracks below for similar moods, or the music index for the full library.',
+    attribution: 'Created for this collection — not used in a video',
+    keywords: ["free bluegrass background music", "banjo instrumental royalty free music", "bluegrass acoustic free download mp3", "free background music for videos"],
+  },
 ];
 
 export const trackBySlug = new Map(tracks.map((t) => [t.slug, t]));
