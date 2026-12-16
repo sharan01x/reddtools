@@ -577,4 +577,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The empty left half and the soft upper sky make this forgiving for menu bars, clocks, widgets and a full column of desktop icons, while the puffin anchors the right side and stays clear of most docks. It works in both themes: the bright overcast sky sits comfortably under light chrome, and the deeper greens and greys in the ledge give dark mode somewhere to rest. Pair it with slate, seafoam or olive UI accents, or pull the moss grey-blue ochre triad into an editor or dashboard palette. Because the horizon is flat and the subject is off-centre, it extends naturally across ultrawide and dual-monitor setups. A good fit for anyone who wants a wildlife wallpaper that feels like a quiet observation rather than a decorative statement.',
   },
+  {
+    file: '/wallpapers/quote-hamming-insight-not-numbers.jpg',
+    slug: 'quote-hamming-insight-not-numbers',
+    title: 'Insight, Not Numbers — Richard Hamming',
+    seoTitle: 'Richard Hamming Quote Wallpaper — Minimal Dark Typography Desktop Background',
+    tags: ['Quotes', 'Richard Hamming', 'Computing', 'Science', 'Typography', 'Minimal', 'Dark'],
+    theme: 'quotes',
+    width: 1344,
+    height: 768,
+    description:
+      'A real, attributed insight set with typographic discipline: "The purpose of computing is insight, not numbers." — Richard Hamming, who opened his 1962 textbook Numerical Methods for Scientists and Engineers with that line as a warning to a generation of programmers who would otherwise drown in output. Hamming spent his working life at Bell Labs insisting that a machine exists to reveal structure, not to manufacture it, and the sentence has outlived every language it was first written in. The typography is the entire design: the quote sits centred in two balanced lines of clean Inter in warm off-white, the attribution set small beneath in tracked IBM Plex Mono. The ground is a deep charcoal field with a soft slate-blue radial glow at its centre and plain dark corners — no ornament, no display type, no clutter. The mood is exacting and calm: a standard for the screen you actually think on.',
+    useCase:
+      'Made for dark mode: the charcoal ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the words appear to float on the desktop itself. The centred block leaves 260 pixels of clear margin on either side, keeping icon columns, widgets and a full dock free of collision, and the soft glow behind the text is gentle enough to sit behind light-mode setups too. Contrast is deliberate — off-white type on near-black — so the sentence stays legible at any display brightness and never reads as decoration behind a window. Pair it with graphite, slate or cool-grey UI accents, a neutral editor theme, and monospaced details in your terminal; the Plex Mono attribution sets the register. A natural backdrop for engineers, data scientists, researchers and students, and a good fit for anyone who wants a workspace that opens on a question rather than a dashboard.',
+  },
 ]
