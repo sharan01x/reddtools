@@ -591,4 +591,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Made for dark mode: the charcoal ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the words appear to float on the desktop itself. The centred block leaves 260 pixels of clear margin on either side, keeping icon columns, widgets and a full dock free of collision, and the soft glow behind the text is gentle enough to sit behind light-mode setups too. Contrast is deliberate — off-white type on near-black — so the sentence stays legible at any display brightness and never reads as decoration behind a window. Pair it with graphite, slate or cool-grey UI accents, a neutral editor theme, and monospaced details in your terminal; the Plex Mono attribution sets the register. A natural backdrop for engineers, data scientists, researchers and students, and a good fit for anyone who wants a workspace that opens on a question rather than a dashboard.',
   },
+  {
+    file: '/wallpapers/plum-facet-abstract.jpg',
+    slug: 'plum-facet-abstract',
+    title: 'Plum Facet Abstract',
+    seoTitle: 'Plum Facet Abstract Wallpaper — Translucent Geometric Desktop Background (Dark)',
+    tags: ['Abstract', 'Geometric', 'Plum', 'Minimal', 'Dark', 'Generative'],
+    theme: 'abstract',
+    width: 1792,
+    height: 1024,
+    description:
+      'A generative composition of broad translucent facets layered across a near-black aubergine ground: panes of deep plum, dusky magenta and muted rose pass over and behind one another, and each edge carries a thin rose-gold highlight so the geometry reads as folded glass rather than painted colour. The translucency does the compositional work — where two panes overlap the plum deepens and the rose warms, so depth accumulates without a single hard shadow. Palette and weight are deliberately uneven: the facets gather and brighten across the upper two-thirds, then subside into a plain, almost black lower band that holds the frame steady. A fine matte grain keeps the wide dark fields from banding on large panels. No text, no glow signature, no focal subject — just quiet structure turning in the dark. The mood is nocturnal and composed, closer to a printed study of layered glass than a screensaver, and it sits beside cobalt fold and graphite helix as the warmest of the collection\'s dark abstracts.',
+    useCase:
+      'Built for dark mode: the aubergine ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the facets appear to float behind your windows rather than sit on them. The strongest structure occupies the upper two-thirds while the lower band stays near-black, which makes it unusually forgiving for icon-heavy desktops, a full dock and stacked widgets. Low overall luminance means less glare on glossy laptop panels during long evening sessions, and the off-centre weighting extends cleanly across ultrawide and dual-monitor setups. Pair it with plum, aubergine or muted brass UI accents, and carry the rose-gold highlight into terminal colours or a dark editor theme — the plum-magenta-rose stack lifts straight into a palette for dashboards and design systems. A good fit for developers, designers and anyone who wants generative geometry that stays quiet through an eight-hour day.',
+  },
 ]
