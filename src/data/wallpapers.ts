@@ -605,4 +605,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Built for dark mode: the aubergine ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the facets appear to float behind your windows rather than sit on them. The strongest structure occupies the upper two-thirds while the lower band stays near-black, which makes it unusually forgiving for icon-heavy desktops, a full dock and stacked widgets. Low overall luminance means less glare on glossy laptop panels during long evening sessions, and the off-centre weighting extends cleanly across ultrawide and dual-monitor setups. Pair it with plum, aubergine or muted brass UI accents, and carry the rose-gold highlight into terminal colours or a dark editor theme — the plum-magenta-rose stack lifts straight into a palette for dashboards and design systems. A good fit for developers, designers and anyone who wants generative geometry that stays quiet through an eight-hour day.',
   },
+  {
+    file: '/wallpapers/sable-julia-lace.jpg',
+    slug: 'sable-julia-lace',
+    title: 'Sable Julia Lace',
+    seoTitle: 'Sable Julia Lace Wallpaper — Monochrome Silver Fractal Desktop Background (1344×768)',
+    tags: ['Fractals', 'Julia Set', 'Monochrome', 'Graphite', 'Minimal', 'Dark', 'Generative'],
+    theme: 'fractals',
+    width: 1344,
+    height: 768,
+    description:
+      'A near-monochrome Julia set rendered in ash, pewter and pale bone against true black. Three logarithmic spirals carry the frame — one climbing out of the lower-left corner, a second turning through the mid-right, and a small tight coil near the top — with hairline lattice veils strung between them. The recursion is genuine: each arm repeats into smaller echoes of itself until the filigree thins to single-pixel dust. Colour stays almost entirely neutral, with only a fractional warm bias in the brightest bone highlights and a fractional cool bias in the mid-greys, so the image throws no colour cast onto the rest of your screen. Roughly forty per cent of the frame is clean black negative space, and that emptiness is what keeps an ornate picture calm. The mood is cold, austere and print-like — frost filigree drifting through still black water — and it sits apart from the chromatic fractals that surround it as the quiet monochrome one.',
+    useCase:
+      'Built for dark mode: the black ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the spirals appear to turn behind your windows rather than sit on top of them. The lower-right quadrant and the upper-left corner are near-empty black, which leaves clear room for icon columns, stacked widgets, a clock overlay or a full dock without collision; the busiest passage, the lower-left spiral, sits where most desktops put nothing at all. Because the palette is neutral it accepts any accent colour you already run — graphite, slate, ice-blue, or a single warm bone accent lifted straight from the highlights. Carry the pewter-to-bone ramp into a neutral editor theme or terminal palette and the wallpaper reads as part of the same system. A good fit for designers and engineers who want generative structure without neon, and for anyone who keeps a dark desktop through long sessions.',
+  },
 ]
