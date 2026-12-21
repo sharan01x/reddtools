@@ -619,4 +619,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'Built for dark mode: the black ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the spirals appear to turn behind your windows rather than sit on top of them. The lower-right quadrant and the upper-left corner are near-empty black, which leaves clear room for icon columns, stacked widgets, a clock overlay or a full dock without collision; the busiest passage, the lower-left spiral, sits where most desktops put nothing at all. Because the palette is neutral it accepts any accent colour you already run — graphite, slate, ice-blue, or a single warm bone accent lifted straight from the highlights. Carry the pewter-to-bone ramp into a neutral editor theme or terminal palette and the wallpaper reads as part of the same system. A good fit for designers and engineers who want generative structure without neon, and for anyone who keeps a dark desktop through long sessions.',
   },
+  {
+    file: '/wallpapers/bamboo-grove-morning-light.jpg',
+    slug: 'bamboo-grove-morning-light',
+    title: 'Bamboo Grove in Morning Light',
+    seoTitle: 'Bamboo Grove Wallpaper — Calm Green Nature Desktop Background (1344×768)',
+    tags: ['Nature', 'Bamboo', 'Green', 'Minimal', 'Calm', 'Forest'],
+    theme: 'nature',
+    width: 1344,
+    height: 768,
+    description:
+      'A bamboo grove held in that first hour of daylight, when the haze has not yet burned off and the light arrives sideways. Tall slender culms stand in soft jade and sage, the nearest ones catching pale mint where the sun grazes them, the deeper stands settling into moss and bottle green. Pale light pools in the centre of the frame and drifts outward into darker edges, so the composition breathes without needing a subject. There is no focal point to stare at — just vertical rhythm, gentle gradient and quiet air. The mood is cool, unhurried and slightly damp, closer to a walk at seven in the morning than to a postcard, and the muted green palette keeps it easy on the eyes during long sessions.',
+    useCase:
+      'The pale centre and darker corners give you natural zones: bright space for a clean desktop, shaded edges where a dock and icon columns can sit without fighting the image. Pairs well with slate, sage or warm-stone accent colours and a light-to-neutral UI theme; the mint-to-moss ramp lifts neatly into a terminal palette or a green-tinted editor theme. Works on a laptop panel where glare is a problem, since nothing in the frame is brighter than a mid-tone. Good for writers and anyone who wants a screen that feels like a window rather than a poster.',
+  },
 ]
