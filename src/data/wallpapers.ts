@@ -633,4 +633,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The pale centre and darker corners give you natural zones: bright space for a clean desktop, shaded edges where a dock and icon columns can sit without fighting the image. Pairs well with slate, sage or warm-stone accent colours and a light-to-neutral UI theme; the mint-to-moss ramp lifts neatly into a terminal palette or a green-tinted editor theme. Works on a laptop panel where glare is a problem, since nothing in the frame is brighter than a mid-tone. Good for writers and anyone who wants a screen that feels like a window rather than a poster.',
   },
+  {
+    file: '/wallpapers/kingfisher-river-morning.jpg',
+    slug: 'kingfisher-river-morning',
+    title: 'Kingfisher on a River Branch at First Light',
+    seoTitle: 'Kingfisher 4K Wallpaper — Calm River Wildlife Desktop Background (1344×768)',
+    tags: ['Animals', 'Kingfisher', 'Bird', 'River', 'Turquoise', 'Calm'],
+    theme: 'animals',
+    width: 1344,
+    height: 768,
+    description:
+      'A common kingfisher held in profile on a moss-covered branch above slow water, the kind of first-light moment where the bird is completely still and the river behind it has gone soft. The palette does the work: an iridescent turquoise-blue crown and wing against a warm rust-orange breast, bridged by a clean white neck flash, all sitting in front of a pale mist-grey background that fades into blurred tan and olive. Nothing in the frame competes with the bird — the bokeh is calm enough to read as atmosphere rather than detail, and the mossy perch gives the composition a quiet horizontal anchor across the lower third. The mood is patient and unhurried, closer to a morning at the riverbank than to a trophy photograph, and the cool blue against warm orange keeps the image alive without being loud.',
+    useCase:
+      'The near-white upper background keeps menu bars, clocks and widgets legible while the bird sits left of centre, leaving the right side as clean breathing room for icons or a dock. It suits light-themed desktops best — a pale grey field with one saturated subject — and pairs naturally with turquoise, teal or burnt-orange UI accents lifted straight from the bird itself. Because the centre-right stays quiet, it also works behind a large single window or an ultrawide crop that keeps the subject at the edge. A good fit for people who want wildlife on screen without a busy photograph behind their work.',
+  },
 ]
