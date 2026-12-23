@@ -804,6 +804,20 @@ export const tracks: Track[] = [
     attribution: 'Created for this collection — not used in a video',
     keywords: ["free bluegrass background music", "banjo instrumental royalty free music", "bluegrass acoustic free download mp3", "free background music for videos"],
   },
+  {
+    file: '/music/acid-jazz-groove.mp3',
+    slug: 'acid-jazz-groove',
+    title: 'Acid Jazz Groove',
+    seoTitle: 'Acid Jazz Groove Instrumental — Free Background Music for Edits',
+    duration: '3:00',
+    seconds: 180,
+    tags: ["Acid Jazz", "Groove", "Mid-tempo", "Instrumental"],
+    description: 'A loose, head-nodding acid jazz instrumental built on a warm electric-piano chord bed, walking bass and a relaxed live-feel drum groove, with muted guitar chops and short brass stabs colouring the top. Clean modern production keeps the low end round and the ride cymbal airy — a laid-back, urban mood that never gets in the way of a voiceover.',
+    useCase: 'The unhurried, groovy pocket carries a sophisticated, street-smart character — ideal for café and restaurant branding, fashion and lifestyle edits, cooking videos, interior and design showcases, and city or commute B-roll. It sits cleanly under narration at low volume and loops without a jolt.',
+    closing: 'At 3:00, Acid Jazz Groove is easy to loop or trim to fit your edit. The MP3 download above is free for personal and commercial use. It is one of 60 tracks in a collection we made ourselves — see the neighbouring tracks below for similar moods, or the music index for the full library.',
+    attribution: 'Created for this collection — not used in a video',
+    keywords: ["free acid jazz background music", "acid jazz instrumental royalty free music", "jazz groove free download mp3", "free background music for videos"],
+  },
 ];
 
 export const trackBySlug = new Map(tracks.map((t) => [t.slug, t]));
