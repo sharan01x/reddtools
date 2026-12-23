@@ -647,4 +647,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The near-white upper background keeps menu bars, clocks and widgets legible while the bird sits left of centre, leaving the right side as clean breathing room for icons or a dock. It suits light-themed desktops best — a pale grey field with one saturated subject — and pairs naturally with turquoise, teal or burnt-orange UI accents lifted straight from the bird itself. Because the centre-right stays quiet, it also works behind a large single window or an ultrawide crop that keeps the subject at the edge. A good fit for people who want wildlife on screen without a busy photograph behind their work.',
   },
+  {
+    file: '/wallpapers/quote-eames-details.jpg',
+    slug: 'quote-eames-details',
+    title: 'The Details Are Not the Details — Charles Eames',
+    seoTitle: 'Charles Eames Quote Wallpaper — "The Details Are Not the Details" Minimal Desktop Background (1792×1024)',
+    tags: ['Quotes', 'Typography', 'Charles Eames', 'Design', 'Minimal', 'Light', 'Craft'],
+    theme: 'quotes',
+    width: 1792,
+    height: 1024,
+    description:
+      'A real, attributed insight set with typographic restraint: "The details are not the details. They make the design." — Charles Eames, half of the most influential design partnership of the twentieth century, who spent his career insisting that a chair is not a shape with trim on it but a resolved set of decisions about how material meets the body. The line is the argument behind the Eameses\u2019 entire output: tolerance, radius, the exact shade of a plywood seam. Here the ground is the opposite of the dark plates elsewhere in the collection — warm off-white handmade paper, lit from the upper left so a faint fibre grain catches the raking light, falling away into soft warm grey at the edges. The quote sits centred in Inter, charcoal on paper, with the attribution beneath in small tracked IBM Plex Mono. No ornament, no display type: the frame reads like a margin note in a working sketchbook, quietly exacting, closer to a drafting table than a poster.',
+    useCase:
+      'The first light plate in the quotes set, and the easiest of them to live with on a bright display: the paper-white ground sits comfortably under light-mode chrome and menu bars on macOS, Windows and Linux without the glare of a pure white field. The quote block holds the centre with wide margins on every side, so icon columns, widgets and a full dock land on quiet texture and never collide with the words. The cream-to-grey ramp pairs naturally with warm-grey, brass or ink-blue UI accents and a paper-toned editor theme. Contrast is deliberate — charcoal on off-white — so the sentence stays legible at any brightness. A natural backdrop for designers, craft-led engineers and writers, and a reminder to anyone who ships work that the last five per cent is the whole thing.',
+  },
 ]
