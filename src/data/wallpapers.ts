@@ -606,6 +606,20 @@ export const wallpapers: Wallpaper[] = [
       'Built for dark mode: the aubergine ground dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, so the facets appear to float behind your windows rather than sit on them. The strongest structure occupies the upper two-thirds while the lower band stays near-black, which makes it unusually forgiving for icon-heavy desktops, a full dock and stacked widgets. Low overall luminance means less glare on glossy laptop panels during long evening sessions, and the off-centre weighting extends cleanly across ultrawide and dual-monitor setups. Pair it with plum, aubergine or muted brass UI accents, and carry the rose-gold highlight into terminal colours or a dark editor theme — the plum-magenta-rose stack lifts straight into a palette for dashboards and design systems. A good fit for developers, designers and anyone who wants generative geometry that stays quiet through an eight-hour day.',
   },
   {
+    file: '/wallpapers/sepia-vellum-abstract.jpg',
+    slug: 'sepia-vellum-abstract',
+    title: 'Sepia Vellum Abstract',
+    seoTitle: 'Sepia Vellum Abstract Wallpaper — Warm Folded Paper Desktop Background (1792×1024)',
+    tags: ['Abstract', 'Vellum', 'Sepia', 'Charcoal', 'Minimal', 'Generative'],
+    theme: 'abstract',
+    width: 1792,
+    height: 1024,
+    description:
+      'A generative study in folded vellum: three broad translucent paper planes drift across a slate-charcoal ground, each one catching low light along its fold so the creases read as soft shadow rather than hard geometry. The palette is deliberately narrow and warm — tobacco, burnt umber and aged tan on the planes, easing into caramel in the midtones — against a cool neutral field that holds only the faintest blue cast at one edge. A thin burnt-orange filament runs along the leading edge of the leftmost fold, the single saturated accent in the frame. Where the planes overlap the tan deepens rather than brightens, so depth accumulates without a single glow or lens flare. The brightest passage sits across the upper third and a large calm tan field settles through the centre, giving the composition one still place to rest. No text, no watermark, no focal subject — just light behaving like it does on a sheet of good paper held at an angle. The mood is warm, tactile and unhurried, closer to an expensive stationery photograph than to a screensaver, and it sits beside sediment drift and ochre slipstream as the quietest, most material of the collection\'s abstracts.',
+    useCase:
+      'A warm, low-glare background for long sessions: the charcoal field dissolves into window chrome, docks and menu bars on macOS, Windows and Linux, while the wide central tan area gives windows and large single documents a soft place to sit. The centre is deliberately empty, so most desktop layouts stay legible underneath, but note the tonal break — the upper band is bright and the lower half is dark, so icon labels will want light type in one zone and dark in the other; a dock along the bottom and widgets on the right stay clear of the busiest fold. The neutral ground accepts almost any accent colour you already run: terracotta, brass, olive or a deep ink blue lifted from the shadow side. Pair it with a warm paper-toned editor theme or carry the tan-to-umber ramp into a design-system palette. Best on matte or high-DPI panels, where the smooth gradients stay clean. A good fit for designers, writers and anyone who wants warmth behind their work without a busy photograph.',
+  },
+  {
     file: '/wallpapers/sable-julia-lace.jpg',
     slug: 'sable-julia-lace',
     title: 'Sable Julia Lace',
