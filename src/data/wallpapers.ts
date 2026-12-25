@@ -675,4 +675,18 @@ export const wallpapers: Wallpaper[] = [
     useCase:
       'The first light plate in the quotes set, and the easiest of them to live with on a bright display: the paper-white ground sits comfortably under light-mode chrome and menu bars on macOS, Windows and Linux without the glare of a pure white field. The quote block holds the centre with wide margins on every side, so icon columns, widgets and a full dock land on quiet texture and never collide with the words. The cream-to-grey ramp pairs naturally with warm-grey, brass or ink-blue UI accents and a paper-toned editor theme. Contrast is deliberate — charcoal on off-white — so the sentence stays legible at any brightness. A natural backdrop for designers, craft-led engineers and writers, and a reminder to anyone who ships work that the last five per cent is the whole thing.',
   },
+  {
+    file: '/wallpapers/glacier-ice-fractal.jpg',
+    slug: 'glacier-ice-fractal',
+    title: 'Glacier Ice Fractal',
+    seoTitle: 'Glacier Ice Fractal Wallpaper — Pale Blue Frost Dendrite Desktop Background (1344×768)',
+    tags: ['Fractals', 'Dendrite', 'Glacial', 'Ice Blue', 'Generative', 'Cyan', 'Dark'],
+    theme: 'fractals',
+    width: 1344,
+    height: 768,
+    description:
+      'A frost study drawn as pure recursion: dendrites branch out of a bright central node and repeat into finer echo-branches at every scale, each arm splitting into thinner filaments until the filigree thins to single-pixel crystal. The palette is a single cold ramp — deep navy-slate in the top-left corner, lifting through seafrost cyan into warm-white ice at the tips — so the frame reads as light travelling through frozen water rather than as decoration. Edges are glassy and sharp, with a handful of translucent layers receding behind the main structure to give the pattern real depth instead of flat pattern-matching. Because the brightest mass sits off-centre and the corners hold the darkest values, the picture has a natural direction: the eye starts at the node and drifts right. The mood is cold, exact and quiet — a crystal under a microscope, held still long enough to look properly.',
+    useCase:
+      'A dark-leaning fractal that still leaves room to work: the navy-slate corners and lower band merge into window chrome, docks and menu bars on macOS, Windows and Linux, while the bright crystal mass stays in the middle-right where most layouts leave a window edge. Icons in the corners sit on near-black and keep their labels readable; a dock along the bottom runs over quiet shadow rather than detail. Pair it with cyan, ice-blue or slate UI accents and a cool editor theme — the navy-to-seafrost-to-white ramp lifts straight into a chart palette. Suits developers, mathematicians and anyone who wants generative structure behind the work without colour noise bleeding onto the screen for eight hours.',
+  },
 ]
